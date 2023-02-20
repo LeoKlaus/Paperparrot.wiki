@@ -7,6 +7,7 @@ I'll start by creating the document type _Payroll_, that matches any of the foll
 Then, I create correspondent for my tax office, that matches the words _tax, payroll, salary, payslip_.
 
 ![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/2.png)
+![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/3.png)
 
 I also add a tag for each of my employers that matches their name and the tags _paid_ and _pending_, with pending matching _payroll_.
 
@@ -15,11 +16,11 @@ Now I am ready to add documents and let Paperparrot work its magic. For each pay
 For all payslips that I have received payments, I can replace the tag _pending_ with _paid_.
 Now I already have a nice overview of my statements with all important information being visible at a glance.
 
-![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/3.png)
+![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/4.png)
 
 If I wanted to check whether I'm still missing some of the payments, I can just search for "pending" or select the tag from the quick menu.
 
-![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/4.png)
+![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/5.png)
 
 ## Now let's assume I have to do my taxes for 2021 and need all the relevant documents:
 
