@@ -2,7 +2,7 @@
 
 I'll start by creating the document type _Payroll_, that matches any of the following words: _payroll, salary, payslip_.
 
-![Image](/images/wiki/usage-example/1.png)
+![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/1.png)
 
 Then, I create correspondent for my tax office, that matches the words _tax, payroll, salary, payslip_.
 
