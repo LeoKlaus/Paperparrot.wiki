@@ -7,9 +7,10 @@ I'll start by creating the document type _Payroll_, that matches any of the foll
 Then, I create correspondent for my tax office, that matches the words _tax, payroll, salary, payslip_.
 
 ![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/2.png)
-![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/3.png)
 
 I also add a tag for each of my employers that matches their name and the tags _paid_ and _pending_, with pending matching _payroll_.
+
+![Image](https://github.com/LeoKlaus/Paperparrot/blob/4f8813f193666b3c400c79ba77892f07f0f86c66/images/wiki/usage-example/3.png)
 
 Now I am ready to add documents and let Paperparrot work its magic. For each payslip I add, Paperparrot automatically adds the correspondent _Tax Office_, the document type _Payroll_, the tag _pending_ and a tag corresponding to the employer that issues the payslip. It will also try to determine the creation date.
 
